@@ -1,19 +1,32 @@
-# :earth_americas: GDP dashboard template
+# 🍰 눈으로 보는 분수
 
-A simple Streamlit app showing the GDP of different countries in the world.
+초등학교 4학년 학생이 분수를 숫자만이 아니라 그림으로 확인하며 공부할 수 있는 Streamlit 앱입니다.
 
-[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://gdp-dashboard-template.streamlit.app/)
+## 학습 메뉴
 
-### How to run it on your own machine
+- **분수 만들기:** 분자와 분모를 바꾸며 케이크 조각으로 분수의 크기를 확인합니다.
+- **더하고 빼기:** 분자와 분모를 각각 18까지 설정해 계산합니다. 분모가 다를 때는 공통 분모로 바꾸는 과정과 계산 결과를 그림으로 확인합니다.
+- **분수 비교하기:** 두 분수의 크기를 먼저 예상한 다음, 그림으로 비교합니다.
+- **같은 크기 찾기:** 분자와 분모에 같은 수를 곱해 동치분수를 확인합니다.
+- **분수 퀴즈:** 시작 화면에서 배고파서 슬픈 곰을 만나고, 5문제를 모두 맞히면 곰이 케이크를 먹으며 축하합니다.
 
-1. Install the requirements
+## 로컬에서 실행하기
 
+1. 필요한 패키지를 설치합니다.
+
+   ```bash
+   pip install -r requirements.txt
    ```
-   $ pip install -r requirements.txt
+
+2. 앱을 실행합니다.
+
+   ```bash
+   streamlit run streamlit_app.py
    ```
 
-2. Run the app
+## Streamlit Community Cloud에 배포하기
 
-   ```
-   $ streamlit run streamlit_app.py
-   ```
+1. 이 저장소를 GitHub에 푸시합니다.
+2. [Streamlit Community Cloud](https://share.streamlit.io/)에서 저장소를 연결합니다.
+3. 메인 파일 경로를 `streamlit_app.py`로 지정해 배포합니다.
+4. 배포가 완료되면 발급된 `*.streamlit.app` 주소를 공유합니다.
